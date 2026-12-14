@@ -9,7 +9,7 @@ reliability and good documentation.
 
 ## 🔹 Open-source packages
 
-### [PayZephyr](https://github.com/ken-de-nigerian/payzephyr) · [payzephyr.dev](https://payzephyr.dev)
+### [PayZephyr](https://github.com/ken-de-nigerian/payzephyr) · [payzephyr.dev](https://payzephyr.laravel.cloud)
 
 [![Latest Version](https://img.shields.io/packagist/v/kendenigerian/payzephyr.svg?style=flat-square)](https://packagist.org/packages/kendenigerian/payzephyr)
 [![Downloads](https://img.shields.io/packagist/dt/kendenigerian/payzephyr.svg?style=flat-square)](https://packagist.org/packages/kendenigerian/payzephyr)
